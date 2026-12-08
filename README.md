@@ -6,7 +6,7 @@ Relatório de Impacto à Proteção de Dados Pessoais (RIPD) para a troca das ta
 
 > O Residencial Ipê é um condomínio fictício. Os riscos, notas, prazos e medidas foram definidos para fins de estudo. Este material não é parecer jurídico.
 
-📽️ **Apresentação completa:** [RIPD Reconhecimento Facial em um Condomínio.pdf](RIPD Reconhecimento Facial em um Condomínio.pdf)
+📽️ **Apresentação completa:** [RIPD Reconhecimento Facial em um Condomínio.pdf](RIPD%20Reconhecimento%20Facial%20em%20um%20Condom%C3%ADnio.pdf)
 
 ---
 
